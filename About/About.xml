@@ -22,6 +22,8 @@
     <li>Mlie.CaptureThem</li>
     <li>brrainz.harmony</li>
   </loadAfter>
-  <description></description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.0</modVersion>
+  <description>Capture Them(Mlie.CaptureThem)이 필요합니다.
+
+적대 진영의 인간형 폰이 쓰러지면 자동으로 Capture Them의 포획 지정을 추가합니다. 플레이어 진영, 숨은 진영, 이미 포로인 폰은 제외됩니다.</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.6.11</modVersion>
 </ModMetaData>

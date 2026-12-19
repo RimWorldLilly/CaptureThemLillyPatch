@@ -1,0 +1,3 @@
+v1.6.11
+- [문서] About.xml의 modVersion을 누적 커밋 수 규칙에 맞춰 1.6.11로 갱신
+- [문서] About.xml 설명 보강
