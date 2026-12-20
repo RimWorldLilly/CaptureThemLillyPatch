@@ -1,3 +1,8 @@
+v1.6.12
+- [문서] About.xml 설명을 MakeDowned 이후 적대 인간형 Pawn 필터, Capture Them 지정 추가, 설정 토글 및 의존성에 맞춰 한국어/영어로 상세화
+- [문서] 개인 계정 프로필 URL을 실제 저장소 README·소스 통합 링크로 수정
+- [문서] README.md 신규 작성
+
 v1.6.11
 - [문서] About.xml의 modVersion을 누적 커밋 수 규칙에 맞춰 1.6.11로 갱신
 - [문서] About.xml 설명 보강

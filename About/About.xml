@@ -3,27 +3,50 @@
   <name>Capture Them Patch</name>
   <packageId>Lilly.CaptureThem</packageId>
   <author>Lilly</author>
-  <url>https://github.com/lilly1987</url>
-  <supportedVersions>
-    <li>1.6</li>
-  </supportedVersions>
+  <url>https://github.com/RimWorldLilly/CaptureThemLillyPatch</url>
+  <supportedVersions><li>1.6</li></supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>brrainz.harmony</packageId>
-      <displayName>Harmony</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
-      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
-    </li>
-    <li>
-      <packageId>Mlie.CaptureThem</packageId>
-    </li>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
+    <li><packageId>Mlie.CaptureThem</packageId><displayName>Capture Them</displayName></li>
   </modDependencies>
-  <loadAfter>
-    <li>Mlie.CaptureThem</li>
-    <li>brrainz.harmony</li>
-  </loadAfter>
-  <description>Capture Them(Mlie.CaptureThem)이 필요합니다.
+  <loadAfter><li>Mlie.CaptureThem</li><li>brrainz.harmony</li></loadAfter>
+  <description>[한국어]
+Capture Them(Mlie.CaptureThem)의 포획 시스템을 보완하는 RimWorld 1.6용 패치입니다. 적대 세력의 인간형 Pawn이 쓰러지는 순간 Capture Them의 포획 지정을 자동으로 추가해, 매번 직접 포획 명령을 내리지 않아도 되도록 합니다.
 
-적대 진영의 인간형 폰이 쓰러지면 자동으로 Capture Them의 포획 지정을 추가합니다. 플레이어 진영, 숨은 진영, 이미 포로인 폰은 제외됩니다.</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.11</modVersion>
+[작동 방식]
+• Pawn_HealthTracker.MakeDowned 실행 후 해당 Pawn의 세력, 종족 및 맵 상태를 확인합니다.
+• 플레이어 세력이 아니고, 숨은 세력도 아니며, 플레이어에게 적대적인 세력에 속한 인간형 Pawn만 대상으로 합니다.
+• 이미 플레이어 식민지의 포로인 Pawn은 제외합니다.
+• 조건을 만족하면 해당 Pawn에 걸린 기존 지정 명령을 제거한 뒤 Capture Them의 CaptureThemCapture 지정을 추가합니다.
+• 실제 포획 작업과 포로 운반·수용 절차는 Capture Them이 담당합니다. 이 패치는 자체 체포 작업을 구현하지 않습니다.
+
+[설정]
+• Patch: 자동 포획 지정 패치를 켜거나 끕니다. 기본값은 켜짐입니다.
+• Debug Mode: 진단 로그 출력을 켜거나 끕니다. 기본값은 꺼짐입니다.
+• 설정은 모드 옵션에서 변경하고 저장됩니다.
+
+[의존성 및 범위]
+• Capture Them(Mlie.CaptureThem)과 Harmony가 필요합니다.
+• 메타데이터가 선언한 지원 버전은 RimWorld 1.6입니다.
+• Pawn이 맵에 없거나 세력·종족 정보를 확인할 수 없는 경우, 인간형이 아닌 경우, 비적대·플레이어·숨은 세력인 경우에는 지정하지 않습니다.
+• 예외가 발생하면 패치 로그에 진단 정보를 남깁니다.
+
+[English]
+A RimWorld 1.6 compatibility patch for Capture Them (Mlie.CaptureThem). When an enemy humanlike pawn becomes downed, the patch automatically adds Capture Them's capture designation.
+
+[How it works]
+• Runs after Pawn_HealthTracker.MakeDowned and checks the pawn's faction, race, map, and designation manager.
+• Targets humanlike pawns belonging to a non-player, non-hidden faction hostile to the player.
+• Excludes pawns already held as colony prisoners.
+• Removes existing designations on the pawn and adds Capture Them's CaptureThemCapture designation.
+• Capture Them remains responsible for the actual capture job, transport, and prisoner handling. This patch does not create its own arrest job.
+
+[Settings]
+• Patch enables or disables the automatic designation patch (default: enabled).
+• Debug Mode controls diagnostic logging (default: disabled).
+
+Capture Them and Harmony are required. The About metadata declares RimWorld 1.6 support. Pawns without valid faction/map data, non-humanlike pawns, player pawns, hidden factions, and non-hostile factions are not designated.
+
+More details &amp; source code: https://github.com/RimWorldLilly/CaptureThemLillyPatch#readme</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.6.12</modVersion>
 </ModMetaData>
