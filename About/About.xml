@@ -47,6 +47,16 @@ A RimWorld 1.6 compatibility patch for Capture Them (Mlie.CaptureThem). When an 
 
 Capture Them and Harmony are required. The About metadata declares RimWorld 1.6 support. Pawns without valid faction/map data, non-humanlike pawns, player pawns, hidden factions, and non-hostile factions are not designated.
 
+[저작권 및 라이선스]
+저작권자: Copyright (C) 2026 Lilly
+라이선스: GNU General Public License v3.0 only (GPL-3.0-only)
+라이선스 전문: https://github.com/RimWorldLilly/CaptureThemLillyPatch/blob/master/LICENSE
+
+[Copyright &amp; License]
+Copyright holder: Copyright (C) 2026 Lilly
+License: GNU General Public License v3.0 only (GPL-3.0-only)
+Full license text: https://github.com/RimWorldLilly/CaptureThemLillyPatch/blob/master/LICENSE
+
 More details &amp; source code: https://github.com/RimWorldLilly/CaptureThemLillyPatch#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.12</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.6.13</modVersion>
 </ModMetaData>

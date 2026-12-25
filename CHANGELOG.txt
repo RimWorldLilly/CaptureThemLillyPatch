@@ -1,3 +1,7 @@
+v1.6.13
+- [라이선스] 자체 제작 저작물에 GNU GPL v3.0 only (GPL-3.0-only) 적용 및 정식 LICENSE 전문 추가
+- [문서/About] 한국어·영어 저작권 및 라이선스 고지와 LICENSE 전문 링크 추가
+
 v1.6.12
 - [문서] About.xml 설명을 MakeDowned 이후 적대 인간형 Pawn 필터, Capture Them 지정 추가, 설정 토글 및 의존성에 맞춰 한국어/영어로 상세화
 - [문서] 개인 계정 프로필 URL을 실제 저장소 README·소스 통합 링크로 수정
